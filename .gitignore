@@ -163,3 +163,7 @@ cython_debug/
 *.typ
 *.pdf
 *.png
+
+# Personal feedback and its review
+/feedback1.txt
+/feedback1_review.md

@@ -1,0 +1,27 @@
+/usr/local/lib/python3.13/dist-packages/gymnasium/envs/registration.py:511: DeprecationWarning: WARN: The environment LunarLander-v2 is out of date. You should consider upgrading to version `v3`.
+  logger.deprecation(
+
+---------------------------------------------------------------------------
+
+DeprecatedEnv                             Traceback (most recent call last)
+
+/tmp/ipykernel_3600/3511301419.py in <cell line: 0>()
+      2 dim_state = 8
+      3 num_action = 4
+----> 4 env = gym.make(envname)
+      5 
+      6 actor = Actor(dim_state = 8, num_action = 4).to(device)
+
+2 frames
+
+/usr/local/lib/python3.13/dist-packages/gymnasium/envs/registration.py in _check_version_exists(ns, name, version)
+    423 
+    424     if latest_spec is not None and version < latest_spec.version:
+--> 425         raise error.DeprecatedEnv(
+    426             f"Environment version v{version} for `{get_env_id(ns, name, None)}` is deprecated. "
+    427             f"Please use `{latest_spec.id}` instead."
+
+DeprecatedEnv: Environment version v2 for `LunarLander` is deprecated. Please use `LunarLander-v3` instead.
+
+
+=> v3でOK(TA確認済み)
